@@ -1,6 +1,6 @@
 # Transit Pulse Sandbox
 
-[![CI](https://github.com/KanadeK/transit-pulse-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/transit-pulse-sandbox/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/KanadeK/transit-pulse-sandbox)](https://github.com/KanadeK/transit-pulse-sandbox/releases)
+[![CI](https://github.com/KanadeK/transit-pulse-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/transit-pulse-sandbox/actions/workflows/ci.yml) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/KanadeK/transit-pulse-sandbox)](https://github.com/KanadeK/transit-pulse-sandbox/releases)
 
 > **v0.1.0** — an offline, deterministic transit reliability lab for seeing the trade-offs between frequency, crowding, waiting, capacity, delays and an energy proxy.
 
